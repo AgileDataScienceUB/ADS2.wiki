@@ -52,7 +52,7 @@ Another step to configure a new routes file, is adding it to the file `flask_app
 <br>
 
 ### Source data access
-Although `Flask` has a set of different ORM _(Object-Relational mapping)_ libraries that allow to link in-memory with database instances and automatically propagate any in-memory change to the database, at this stage, the application is prepared to access data files that should be stored in the folder `src/server/data`. This is because the current design of application does not expect to create new data from the client perspective. If this changes at any point, a database will definitely be a better option.
+Although `Flask` has a set of different ORM _(Object-Relational mapping)_ libraries (as http://flask.pocoo.org/docs/0.12/patterns/sqlalchemy/) that allow to link in-memory with database instances and automatically propagate any in-memory change to the database, at this stage, the application is prepared to access data files that should be stored in the folder `src/server/data`. This is because the current design of application does not expect to create new data from the client perspective. If this changes at any point, a database will definitely be a better option.
 
 To avoid conflicts, the name of the files should be self-explanatory. All of the files should have _CSV_ format and a column `value` that contains the important information for each entity (neighborhood or district).
 
