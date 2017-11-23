@@ -47,7 +47,7 @@ Another step to configure a new routes file, is adding it to the file `flask_app
 - Import (right now, line number 5)
 - BLUEPRINTS (right now, line number 14)
 
-
+<br>
 ### Source data access
 Although `Flask` has a set of different ORM _(Object-Relational mapping)_ libraries that allow to link in-memory with database instances and automatically propagate any in-memory change to the database, at this stage, the application is prepared to access data files that should be stored in the folder `src/server/data`. This is because the current design of application does not expect to create new data from the client perspective. If this changes at any point, a database will definitely be a better option.
 
@@ -56,4 +56,6 @@ To avoid conflicts, the name of the files should be self-explanatory. All of the
 Remembering that all the modules are executed from the `app.py`path, to access a file inside of the `data`folder, the relative path to the `data`folder will always be: `"./data/"`
 <br> 
 ### Models
-### API Access
+Two different models are required into the application: `Neighborhood` and `District`. They will should have one attribute for each type of data to be used. All the instances of those models should be created when the application starts: (reading the source files + putting the information into the instances).
+
+Still need to decide what to do with the graph.
