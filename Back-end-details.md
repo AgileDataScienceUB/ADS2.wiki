@@ -29,9 +29,11 @@ The `manage.py` file has a routine named `runserver` that runs the application. 
 ### Configuration
 Defined in `src/server/flask_app/config.py`, this file contains a set of code that allows to configure the parameters of the appliaction before executed.
 <br>
+
 ### Logging
 Actually disabled, should be turn on in production so all the in-console output of the application when executed is saved in a file. The logger configuration is defined at: `src/server/flask_app/config.py`at the function named `setup_logger()`.
 <br>
+
 ### Routes
 The routes of the application, also named _endpoints_ define the set of urls where the server will be listening for requests. Those urls should be self-explanatories with the action that they are executing into the backend.
 
@@ -48,6 +50,7 @@ Another step to configure a new routes file, is adding it to the file `flask_app
 - BLUEPRINTS (right now, line number 14)
 
 <br>
+
 ### Source data access
 Although `Flask` has a set of different ORM _(Object-Relational mapping)_ libraries that allow to link in-memory with database instances and automatically propagate any in-memory change to the database, at this stage, the application is prepared to access data files that should be stored in the folder `src/server/data`. This is because the current design of application does not expect to create new data from the client perspective. If this changes at any point, a database will definitely be a better option.
 
